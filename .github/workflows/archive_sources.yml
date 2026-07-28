@@ -4,7 +4,7 @@ on:
   push:
     branches: [main]
     paths:
-      - archive_urls.py
+      - archive_urls_fast.py
       - .github/workflows/archive_sources.yml
   issues:
     types: [opened]
@@ -13,10 +13,14 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: amex-wayback-preservation
+  cancel-in-progress: true
+
 jobs:
   preserve:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 30
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
@@ -26,14 +30,24 @@ jobs:
         with:
           python-version: '3.12'
 
+      - name: Mark workflow start
+        run: |
+          date -u +"%Y-%m-%dT%H:%M:%SZ" > workflow_started.txt
+          git config user.name "evidence-preservation-bot"
+          git config user.email "evidence-preservation-bot@users.noreply.github.com"
+          git add workflow_started.txt
+          git commit -m "Mark Wayback preservation workflow start" || true
+          git push || true
+
       - name: Install dependency
         run: python -m pip install --disable-pip-version-check requests
 
       - name: Submit Save Page Now requests
-        run: python archive_urls.py
+        run: python archive_urls_fast.py
 
       - name: Commit preservation results
         run: |
+          git pull --rebase
           git config user.name "evidence-preservation-bot"
           git config user.email "evidence-preservation-bot@users.noreply.github.com"
           git add archive_results.json archive_results.csv archive_results.md
