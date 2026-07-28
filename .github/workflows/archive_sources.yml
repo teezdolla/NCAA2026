@@ -41,3 +41,5 @@ jobs:
             git commit -m "Record Wayback preservation results"
             git push
           fi
+
+# Triggered after workflow creation so the push event is evaluated with the workflow already present.
