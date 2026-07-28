@@ -1,0 +1,605 @@
+[
+  {
+    "index": 1,
+    "name": "MSG official event instructions",
+    "live_url": "https://www.msg.com/events-tickets/new-york-knicks-madison-square-garden-june-2026/3B00644AE0098324",
+    "fallback_url_attempted": "",
+    "used_target": "https://www.msg.com/events-tickets/new-york-knicks-madison-square-garden-june-2026/3B00644AE0098324",
+    "archive_url": "https://web.archive.org/web/20260728175359/https://www.msg.com/events-tickets/new-york-knicks-madison-square-garden-june-2026/3B00644AE0098324",
+    "archive_timestamp": "20260728175359",
+    "before_archive_url": "https://web.archive.org/web/20260728175359/https://www.msg.com/events-tickets/new-york-knicks-madison-square-garden-june-2026/3B00644AE0098324",
+    "before_timestamp": "20260728175359",
+    "captured_at_utc": "2026-07-28T18:00:14.588841+00:00",
+    "success": true,
+    "availability_note": "200",
+    "attempts": [
+      {
+        "attempt": 1,
+        "target": "https://www.msg.com/events-tickets/new-york-knicks-madison-square-garden-june-2026/3B00644AE0098324",
+        "status_code": 302,
+        "content_location": "",
+        "location": "https://web.archive.org/web/20260728175359/https://www.msg.com/events-tickets/new-york-knicks-madison-square-garden-june-2026/3B00644AE0098324",
+        "wayback_error": "",
+        "candidate": "https://web.archive.org/web/20260728175359/https://www.msg.com/events-tickets/new-york-knicks-madison-square-garden-june-2026/3B00644AE0098324"
+      }
+    ]
+  },
+  {
+    "index": 2,
+    "name": "ABC7 security plan and physical enhancements",
+    "live_url": "https://abc7ny.com/live-updates/knicks-spurs-nba-finals-2026-abc-7-schedule-odds-players-more/19206373/entry/19257570/",
+    "fallback_url_attempted": "",
+    "used_target": "https://abc7ny.com/live-updates/knicks-spurs-nba-finals-2026-abc-7-schedule-odds-players-more/19206373/entry/19257570/",
+    "archive_url": "https://web.archive.org/web/20260728175439/https://abc7ny.com/live-updates/knicks-spurs-nba-finals-2026-abc-7-schedule-odds-players-more/19206373/entry/19257570/",
+    "archive_timestamp": "20260728175439",
+    "before_archive_url": "https://web.archive.org/web/20260728175439/https://abc7ny.com/live-updates/knicks-spurs-nba-finals-2026-abc-7-schedule-odds-players-more/19206373/entry/19257570/",
+    "before_timestamp": "20260728175439",
+    "captured_at_utc": "2026-07-28T18:00:10.321825+00:00",
+    "success": true,
+    "availability_note": "200",
+    "attempts": [
+      {
+        "attempt": 1,
+        "target": "https://abc7ny.com/live-updates/knicks-spurs-nba-finals-2026-abc-7-schedule-odds-players-more/19206373/entry/19257570/",
+        "status_code": 302,
+        "content_location": "",
+        "location": "https://web.archive.org/web/20260728175439/https://abc7ny.com/live-updates/knicks-spurs-nba-finals-2026-abc-7-schedule-odds-players-more/19206373/entry/19257570/",
+        "wayback_error": "",
+        "candidate": "https://web.archive.org/web/20260728175439/https://abc7ny.com/live-updates/knicks-spurs-nba-finals-2026-abc-7-schedule-odds-players-more/19206373/entry/19257570/"
+      }
+    ]
+  },
+  {
+    "index": 3,
+    "name": "FOX 5 NY security checkpoints and pedestrian channeling",
+    "live_url": "https://www.fox5ny.com/news/msg-lockdown-security-perimeter-announced-ahead-knicks-game-3-monday/",
+    "fallback_url_attempted": "",
+    "used_target": "https://www.fox5ny.com/news/msg-lockdown-security-perimeter-announced-ahead-knicks-game-3-monday/",
+    "archive_url": "https://web.archive.org/web/20260728175523/https://www.fox5ny.com/news/msg-lockdown-security-perimeter-announced-ahead-knicks-game-3-monday/",
+    "archive_timestamp": "20260728175523",
+    "before_archive_url": "https://web.archive.org/web/20260728175523/https://www.fox5ny.com/news/msg-lockdown-security-perimeter-announced-ahead-knicks-game-3-monday/",
+    "before_timestamp": "20260728175523",
+    "captured_at_utc": "2026-07-28T18:00:14.213802+00:00",
+    "success": true,
+    "availability_note": "200",
+    "attempts": [
+      {
+        "attempt": 1,
+        "target": "https://www.fox5ny.com/news/msg-lockdown-security-perimeter-announced-ahead-knicks-game-3-monday/",
+        "status_code": 302,
+        "content_location": "",
+        "location": "https://web.archive.org/web/20260728175523/https://www.fox5ny.com/news/msg-lockdown-security-perimeter-announced-ahead-knicks-game-3-monday/",
+        "wayback_error": "",
+        "candidate": "https://web.archive.org/web/20260728175523/https://www.fox5ny.com/news/msg-lockdown-security-perimeter-announced-ahead-knicks-game-3-monday/"
+      }
+    ]
+  },
+  {
+    "index": 4,
+    "name": "NY1 secure zone and screening report",
+    "live_url": "https://ny1.com/nyc/all-boroughs/news/2026/06/08/security-madison-square-garden-trump-knicks-spurs-game-3-nba-finals",
+    "fallback_url_attempted": "",
+    "used_target": "https://ny1.com/nyc/all-boroughs/news/2026/06/08/security-madison-square-garden-trump-knicks-spurs-game-3-nba-finals",
+    "archive_url": "https://web.archive.org/web/20260728175606/https://ny1.com/nyc/all-boroughs/news/2026/06/08/security-madison-square-garden-trump-knicks-spurs-game-3-nba-finals",
+    "archive_timestamp": "20260728175606",
+    "before_archive_url": "https://web.archive.org/web/20260728175606/https://ny1.com/nyc/all-boroughs/news/2026/06/08/security-madison-square-garden-trump-knicks-spurs-game-3-nba-finals",
+    "before_timestamp": "20260728175606",
+    "captured_at_utc": "2026-07-28T18:00:47.354874+00:00",
+    "success": true,
+    "availability_note": "200",
+    "attempts": [
+      {
+        "attempt": 1,
+        "target": "https://ny1.com/nyc/all-boroughs/news/2026/06/08/security-madison-square-garden-trump-knicks-spurs-game-3-nba-finals",
+        "status_code": 302,
+        "content_location": "",
+        "location": "https://web.archive.org/web/20260728175606/https://ny1.com/nyc/all-boroughs/news/2026/06/08/security-madison-square-garden-trump-knicks-spurs-game-3-nba-finals",
+        "wayback_error": "",
+        "candidate": "https://web.archive.org/web/20260728175606/https://ny1.com/nyc/all-boroughs/news/2026/06/08/security-madison-square-garden-trump-knicks-spurs-game-3-nba-finals"
+      }
+    ]
+  },
+  {
+    "index": 5,
+    "name": "Sports Illustrated five access points and security wall",
+    "live_url": "https://www.si.com/nba/finals/how-president-trump-attendance-nyc-buzz-reshaped-msg",
+    "fallback_url_attempted": "",
+    "used_target": "https://www.si.com/nba/finals/how-president-trump-attendance-nyc-buzz-reshaped-msg",
+    "archive_url": "https://web.archive.org/web/20260728175652/https://www.si.com/nba/finals/how-president-trump-attendance-nyc-buzz-reshaped-msg",
+    "archive_timestamp": "20260728175652",
+    "before_archive_url": "https://web.archive.org/web/20260728175652/https://www.si.com/nba/finals/how-president-trump-attendance-nyc-buzz-reshaped-msg",
+    "before_timestamp": "20260728175652",
+    "captured_at_utc": "2026-07-28T18:00:49.964883+00:00",
+    "success": true,
+    "availability_note": "200",
+    "attempts": [
+      {
+        "attempt": 1,
+        "target": "https://www.si.com/nba/finals/how-president-trump-attendance-nyc-buzz-reshaped-msg",
+        "status_code": 302,
+        "content_location": "",
+        "location": "https://web.archive.org/web/20260728175652/https://www.si.com/nba/finals/how-president-trump-attendance-nyc-buzz-reshaped-msg",
+        "wayback_error": "",
+        "candidate": "https://web.archive.org/web/20260728175652/https://www.si.com/nba/finals/how-president-trump-attendance-nyc-buzz-reshaped-msg"
+      }
+    ]
+  },
+  {
+    "index": 6,
+    "name": "TickPick About page",
+    "live_url": "https://www.tickpick.com/about/",
+    "fallback_url_attempted": "",
+    "used_target": "https://www.tickpick.com/about/",
+    "archive_url": "https://web.archive.org/web/20260728175904/https://www.tickpick.com/about/",
+    "archive_timestamp": "20260728175904",
+    "before_archive_url": "https://web.archive.org/web/20260728175904/https://www.tickpick.com/about/",
+    "before_timestamp": "20260728175904",
+    "captured_at_utc": "2026-07-28T18:00:48.300349+00:00",
+    "success": true,
+    "availability_note": "200",
+    "attempts": [
+      {
+        "attempt": 1,
+        "target": "https://www.tickpick.com/about/",
+        "status_code": 302,
+        "content_location": "",
+        "location": "https://web.archive.org/web/20260728175904/https://www.tickpick.com/about/",
+        "wayback_error": "",
+        "candidate": "https://web.archive.org/web/20260728175904/https://www.tickpick.com/about/"
+      }
+    ]
+  },
+  {
+    "index": 7,
+    "name": "TickPick BuyerTrust Guarantee",
+    "live_url": "https://www.tickpick.com/buyertrust-guarantee/",
+    "fallback_url_attempted": "",
+    "used_target": "https://www.tickpick.com/buyertrust-guarantee/",
+    "archive_url": "https://web.archive.org/web/20260728175952/https://www.tickpick.com/buyertrust-guarantee/",
+    "archive_timestamp": "20260728175952",
+    "before_archive_url": "",
+    "before_timestamp": "",
+    "captured_at_utc": "2026-07-28T18:01:24.521854+00:00",
+    "success": true,
+    "availability_note": "200",
+    "attempts": [
+      {
+        "attempt": 1,
+        "target": "https://www.tickpick.com/buyertrust-guarantee/",
+        "status_code": 302,
+        "content_location": "",
+        "location": "https://web.archive.org/web/20260728175952/https://www.tickpick.com/buyertrust-guarantee/",
+        "wayback_error": "",
+        "candidate": "https://web.archive.org/web/20260728175952/https://www.tickpick.com/buyertrust-guarantee/"
+      }
+    ]
+  },
+  {
+    "index": 8,
+    "name": "TickPick security-perimeter post",
+    "live_url": "https://x.com/TickPick/status/2063979577211228389",
+    "fallback_url_attempted": "https://twitter.com/TickPick/status/2063979577211228389",
+    "used_target": "https://twitter.com/TickPick/status/2063979577211228389",
+    "archive_url": "",
+    "archive_timestamp": "",
+    "before_archive_url": "",
+    "before_timestamp": "",
+    "captured_at_utc": "2026-07-28T18:02:37.453972+00:00",
+    "success": false,
+    "availability_note": "no available snapshot returned",
+    "attempts": [
+      {
+        "attempt": 1,
+        "target": "https://x.com/TickPick/status/2063979577211228389",
+        "status_code": 523,
+        "content_location": "",
+        "location": "",
+        "wayback_error": "",
+        "candidate": ""
+      },
+      {
+        "attempt": 2,
+        "target": "https://x.com/TickPick/status/2063979577211228389",
+        "status_code": 523,
+        "content_location": "",
+        "location": "",
+        "wayback_error": "",
+        "candidate": ""
+      },
+      {
+        "attempt": 1,
+        "target": "https://twitter.com/TickPick/status/2063979577211228389",
+        "status_code": 523,
+        "content_location": "",
+        "location": "",
+        "wayback_error": "",
+        "candidate": ""
+      },
+      {
+        "attempt": 2,
+        "target": "https://twitter.com/TickPick/status/2063979577211228389",
+        "status_code": 523,
+        "content_location": "",
+        "location": "",
+        "wayback_error": "",
+        "candidate": ""
+      }
+    ]
+  },
+  {
+    "index": 9,
+    "name": "Reuters post-event report, syndicated by CNA",
+    "live_url": "https://www.channelnewsasia.com/sport/ticketholders-boo-trump-nba-finals-security-clogs-entry-madison-square-garden-6170196",
+    "fallback_url_attempted": "",
+    "used_target": "https://www.channelnewsasia.com/sport/ticketholders-boo-trump-nba-finals-security-clogs-entry-madison-square-garden-6170196",
+    "archive_url": "https://web.archive.org/web/20260728180145/https://www.channelnewsasia.com/sport/trump-greeted-boos-nba-finals-in-madison-square-garden-6170196",
+    "archive_timestamp": "",
+    "before_archive_url": "",
+    "before_timestamp": "",
+    "captured_at_utc": "2026-07-28T18:03:07.178008+00:00",
+    "success": true,
+    "availability_note": "no available snapshot returned",
+    "attempts": [
+      {
+        "attempt": 1,
+        "target": "https://www.channelnewsasia.com/sport/ticketholders-boo-trump-nba-finals-security-clogs-entry-madison-square-garden-6170196",
+        "status_code": 302,
+        "content_location": "",
+        "location": "https://web.archive.org/web/20260728180145/https://www.channelnewsasia.com/sport/trump-greeted-boos-nba-finals-in-madison-square-garden-6170196",
+        "wayback_error": "",
+        "candidate": "https://web.archive.org/web/20260728180145/https://www.channelnewsasia.com/sport/trump-greeted-boos-nba-finals-in-madison-square-garden-6170196"
+      }
+    ]
+  },
+  {
+    "index": 10,
+    "name": "CBS New York post-event report",
+    "live_url": "https://www.cbsnews.com/newyork/news/nba-finals-new-york-knicks-san-antonio-spurs-president-trump/",
+    "fallback_url_attempted": "",
+    "used_target": "https://www.cbsnews.com/newyork/news/nba-finals-new-york-knicks-san-antonio-spurs-president-trump/",
+    "archive_url": "https://web.archive.org/web/20260728180132/https://www.cbsnews.com/newyork/news/nba-finals-new-york-knicks-san-antonio-spurs-president-trump/",
+    "archive_timestamp": "20260728180132",
+    "before_archive_url": "https://web.archive.org/web/20260628131818/https://www.cbsnews.com/newyork/news/nba-finals-new-york-knicks-san-antonio-spurs-president-trump/",
+    "before_timestamp": "20260628131818",
+    "captured_at_utc": "2026-07-28T18:02:21.577754+00:00",
+    "success": true,
+    "availability_note": "200",
+    "attempts": [
+      {
+        "attempt": 1,
+        "target": "https://www.cbsnews.com/newyork/news/nba-finals-new-york-knicks-san-antonio-spurs-president-trump/",
+        "status_code": 302,
+        "content_location": "",
+        "location": "https://web.archive.org/web/20260728180132/https://www.cbsnews.com/newyork/news/nba-finals-new-york-knicks-san-antonio-spurs-president-trump/",
+        "wayback_error": "",
+        "candidate": "https://web.archive.org/web/20260728180132/https://www.cbsnews.com/newyork/news/nba-finals-new-york-knicks-san-antonio-spurs-president-trump/"
+      }
+    ]
+  },
+  {
+    "index": 11,
+    "name": "Darren Rovell rerouting account",
+    "live_url": "https://x.com/darrenrovell/status/2064104796424986761",
+    "fallback_url_attempted": "https://twitter.com/darrenrovell/status/2064104796424986761",
+    "used_target": "https://twitter.com/darrenrovell/status/2064104796424986761",
+    "archive_url": "",
+    "archive_timestamp": "",
+    "before_archive_url": "",
+    "before_timestamp": "",
+    "captured_at_utc": "2026-07-28T18:08:38.665194+00:00",
+    "success": false,
+    "availability_note": "no available snapshot returned",
+    "attempts": [
+      {
+        "attempt": 1,
+        "target": "https://x.com/darrenrovell/status/2064104796424986761",
+        "error": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /save/https://x.com/darrenrovell/status/2064104796424986761 (Caused by ConnectTimeoutError(<HTTPSConnection(host='web.archive.org', port=443) at 0x7f28453b9dc0>, 'Connection to web.archive.org timed out. (connect timeout=180)'))"
+      },
+      {
+        "attempt": 2,
+        "target": "https://x.com/darrenrovell/status/2064104796424986761",
+        "status_code": 523,
+        "content_location": "",
+        "location": "",
+        "wayback_error": "",
+        "candidate": ""
+      },
+      {
+        "attempt": 1,
+        "target": "https://twitter.com/darrenrovell/status/2064104796424986761",
+        "error": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /save/https://twitter.com/darrenrovell/status/2064104796424986761 (Caused by ConnectTimeoutError(<HTTPSConnection(host='web.archive.org', port=443) at 0x7f28453b96d0>, 'Connection to web.archive.org timed out. (connect timeout=180)'))"
+      },
+      {
+        "attempt": 2,
+        "target": "https://twitter.com/darrenrovell/status/2064104796424986761",
+        "status_code": 523,
+        "content_location": "",
+        "location": "",
+        "wayback_error": "",
+        "candidate": ""
+      }
+    ]
+  },
+  {
+    "index": 12,
+    "name": "Nate Silver multi-block line report",
+    "live_url": "https://x.com/NateSilver538/status/2064107301036831169",
+    "fallback_url_attempted": "https://twitter.com/NateSilver538/status/2064107301036831169",
+    "used_target": "https://twitter.com/NateSilver538/status/2064107301036831169",
+    "archive_url": "",
+    "archive_timestamp": "",
+    "before_archive_url": "",
+    "before_timestamp": "",
+    "captured_at_utc": "2026-07-28T18:05:24.024053+00:00",
+    "success": false,
+    "availability_note": "no available snapshot returned",
+    "attempts": [
+      {
+        "attempt": 1,
+        "target": "https://x.com/NateSilver538/status/2064107301036831169",
+        "status_code": 523,
+        "content_location": "",
+        "location": "",
+        "wayback_error": "",
+        "candidate": ""
+      },
+      {
+        "attempt": 2,
+        "target": "https://x.com/NateSilver538/status/2064107301036831169",
+        "status_code": 523,
+        "content_location": "",
+        "location": "",
+        "wayback_error": "",
+        "candidate": ""
+      },
+      {
+        "attempt": 1,
+        "target": "https://twitter.com/NateSilver538/status/2064107301036831169",
+        "status_code": 523,
+        "content_location": "",
+        "location": "",
+        "wayback_error": "",
+        "candidate": ""
+      },
+      {
+        "attempt": 2,
+        "target": "https://twitter.com/NateSilver538/status/2064107301036831169",
+        "status_code": 523,
+        "content_location": "",
+        "location": "",
+        "wayback_error": "",
+        "candidate": ""
+      }
+    ]
+  },
+  {
+    "index": 13,
+    "name": "Christopher Robbins video",
+    "live_url": "https://x.com/ChristRobbins/status/2064109382434975855",
+    "fallback_url_attempted": "https://twitter.com/ChristRobbins/status/2064109382434975855",
+    "used_target": "https://twitter.com/ChristRobbins/status/2064109382434975855",
+    "archive_url": "",
+    "archive_timestamp": "",
+    "before_archive_url": "",
+    "before_timestamp": "",
+    "captured_at_utc": "2026-07-28T18:08:47.740836+00:00",
+    "success": false,
+    "availability_note": "no available snapshot returned",
+    "attempts": [
+      {
+        "attempt": 1,
+        "target": "https://x.com/ChristRobbins/status/2064109382434975855",
+        "status_code": 523,
+        "content_location": "",
+        "location": "",
+        "wayback_error": "",
+        "candidate": ""
+      },
+      {
+        "attempt": 2,
+        "target": "https://x.com/ChristRobbins/status/2064109382434975855",
+        "status_code": 523,
+        "content_location": "",
+        "location": "",
+        "wayback_error": "",
+        "candidate": ""
+      },
+      {
+        "attempt": 1,
+        "target": "https://twitter.com/ChristRobbins/status/2064109382434975855",
+        "status_code": 523,
+        "content_location": "",
+        "location": "",
+        "wayback_error": "",
+        "candidate": ""
+      },
+      {
+        "attempt": 2,
+        "target": "https://twitter.com/ChristRobbins/status/2064109382434975855",
+        "error": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /save/https://twitter.com/ChristRobbins/status/2064109382434975855 (Caused by ConnectTimeoutError(<HTTPSConnection(host='web.archive.org', port=443) at 0x7f28453e5a00>, 'Connection to web.archive.org timed out. (connect timeout=180)'))"
+      }
+    ]
+  },
+  {
+    "index": 14,
+    "name": "Mediaite compilation of contemporaneous posts",
+    "live_url": "https://www.mediaite.com/media/sports/trumps-knicks-game-excursion-causes-chaos-and-infuriates-fans-outside-madison-square-garden/",
+    "fallback_url_attempted": "",
+    "used_target": "https://www.mediaite.com/media/sports/trumps-knicks-game-excursion-causes-chaos-and-infuriates-fans-outside-madison-square-garden/",
+    "archive_url": "https://web.archive.org/web/20260728180617/https://www.mediaite.com/media/sports/trumps-knicks-game-excursion-causes-chaos-and-infuriates-fans-outside-madison-square-garden/",
+    "archive_timestamp": "20260728180617",
+    "before_archive_url": "https://web.archive.org/web/20260610142238/https://www.mediaite.com/media/sports/trumps-knicks-game-excursion-causes-chaos-and-infuriates-fans-outside-madison-square-garden/",
+    "before_timestamp": "20260610142238",
+    "captured_at_utc": "2026-07-28T18:07:22.582974+00:00",
+    "success": true,
+    "availability_note": "200",
+    "attempts": [
+      {
+        "attempt": 1,
+        "target": "https://www.mediaite.com/media/sports/trumps-knicks-game-excursion-causes-chaos-and-infuriates-fans-outside-madison-square-garden/",
+        "status_code": 302,
+        "content_location": "",
+        "location": "https://web.archive.org/web/20260728180617/https://www.mediaite.com/media/sports/trumps-knicks-game-excursion-causes-chaos-and-infuriates-fans-outside-madison-square-garden/",
+        "wayback_error": "",
+        "candidate": "https://web.archive.org/web/20260728180617/https://www.mediaite.com/media/sports/trumps-knicks-game-excursion-causes-chaos-and-infuriates-fans-outside-madison-square-garden/"
+      }
+    ]
+  },
+  {
+    "index": 15,
+    "name": "Sports Business Journal postgame Adam Silver statement",
+    "live_url": "https://www.sportsbusinessjournal.com/Articles/2026/06/09/knicks-drop-game-3-as-president-trumps-arrival-causes-ingress-delays-at-msg/",
+    "fallback_url_attempted": "",
+    "used_target": "https://www.sportsbusinessjournal.com/Articles/2026/06/09/knicks-drop-game-3-as-president-trumps-arrival-causes-ingress-delays-at-msg/",
+    "archive_url": "https://web.archive.org/web/20260728180802/https://www.sportsbusinessjournal.com/Articles/2026/06/09/knicks-drop-game-3-as-president-trumps-arrival-causes-ingress-delays-at-msg/",
+    "archive_timestamp": "20260728180802",
+    "before_archive_url": "",
+    "before_timestamp": "",
+    "captured_at_utc": "2026-07-28T18:08:48.736951+00:00",
+    "success": true,
+    "availability_note": "200",
+    "attempts": [
+      {
+        "attempt": 1,
+        "target": "https://www.sportsbusinessjournal.com/Articles/2026/06/09/knicks-drop-game-3-as-president-trumps-arrival-causes-ingress-delays-at-msg/",
+        "status_code": 302,
+        "content_location": "",
+        "location": "https://web.archive.org/web/20260728180802/https://www.sportsbusinessjournal.com/Articles/2026/06/09/knicks-drop-game-3-as-president-trumps-arrival-causes-ingress-delays-at-msg/",
+        "wayback_error": "",
+        "candidate": "https://web.archive.org/web/20260728180802/https://www.sportsbusinessjournal.com/Articles/2026/06/09/knicks-drop-game-3-as-president-trumps-arrival-causes-ingress-delays-at-msg/"
+      }
+    ]
+  },
+  {
+    "index": 16,
+    "name": "Darren Rovell 10 percent seated 90 minutes before tip",
+    "live_url": "https://x.com/darrenrovell/status/2064121542221406718",
+    "fallback_url_attempted": "https://twitter.com/darrenrovell/status/2064121542221406718",
+    "used_target": "https://twitter.com/darrenrovell/status/2064121542221406718",
+    "archive_url": "",
+    "archive_timestamp": "",
+    "before_archive_url": "",
+    "before_timestamp": "",
+    "captured_at_utc": "2026-07-28T18:10:19.899567+00:00",
+    "success": false,
+    "availability_note": "no available snapshot returned",
+    "attempts": [
+      {
+        "attempt": 1,
+        "target": "https://x.com/darrenrovell/status/2064121542221406718",
+        "status_code": 523,
+        "content_location": "",
+        "location": "",
+        "wayback_error": "",
+        "candidate": ""
+      },
+      {
+        "attempt": 2,
+        "target": "https://x.com/darrenrovell/status/2064121542221406718",
+        "status_code": 523,
+        "content_location": "",
+        "location": "",
+        "wayback_error": "",
+        "candidate": ""
+      },
+      {
+        "attempt": 1,
+        "target": "https://twitter.com/darrenrovell/status/2064121542221406718",
+        "status_code": 523,
+        "content_location": "",
+        "location": "",
+        "wayback_error": "",
+        "candidate": ""
+      },
+      {
+        "attempt": 2,
+        "target": "https://twitter.com/darrenrovell/status/2064121542221406718",
+        "status_code": 523,
+        "content_location": "",
+        "location": "",
+        "wayback_error": "",
+        "candidate": ""
+      }
+    ]
+  },
+  {
+    "index": 17,
+    "name": "ESPN / AP U.S. Open security-delay precedent",
+    "live_url": "https://www.espn.com/tennis/story/_/id/46189259/us-open-fans-stuck-line-trump-attendance-causes-delay",
+    "fallback_url_attempted": "",
+    "used_target": "https://www.espn.com/tennis/story/_/id/46189259/us-open-fans-stuck-line-trump-attendance-causes-delay",
+    "archive_url": "https://web.archive.org/web/20260728180854/https://www.espn.com/tennis/story/_/id/46189259/us-open-fans-stuck-line-trump-attendance-causes-delay",
+    "archive_timestamp": "20260728180854",
+    "before_archive_url": "https://web.archive.org/web/20260616203042/https://www.espn.com/tennis/story/_/id/46189259/us-open-fans-stuck-line-trump-attendance-causes-delay",
+    "before_timestamp": "20260616203042",
+    "captured_at_utc": "2026-07-28T18:09:46.457326+00:00",
+    "success": true,
+    "availability_note": "200",
+    "attempts": [
+      {
+        "attempt": 1,
+        "target": "https://www.espn.com/tennis/story/_/id/46189259/us-open-fans-stuck-line-trump-attendance-causes-delay",
+        "status_code": 302,
+        "content_location": "",
+        "location": "https://web.archive.org/web/20260728180854/https://www.espn.com/tennis/story/_/id/46189259/us-open-fans-stuck-line-trump-attendance-causes-delay",
+        "wayback_error": "",
+        "candidate": "https://web.archive.org/web/20260728180854/https://www.espn.com/tennis/story/_/id/46189259/us-open-fans-stuck-line-trump-attendance-causes-delay"
+      }
+    ]
+  },
+  {
+    "index": 18,
+    "name": "IBTimes UK security-plan corroboration",
+    "live_url": "https://www.ibtimes.co.uk/nyc-knicks-nba-finals-security-1801519",
+    "fallback_url_attempted": "",
+    "used_target": "https://www.ibtimes.co.uk/nyc-knicks-nba-finals-security-1801519",
+    "archive_url": "https://web.archive.org/web/20260728180859/https://www.ibtimes.co.uk/nyc-knicks-nba-finals-security-1801519",
+    "archive_timestamp": "20260728180859",
+    "before_archive_url": "https://web.archive.org/web/20260610014027/https://www.ibtimes.co.uk/nyc-knicks-nba-finals-security-1801519",
+    "before_timestamp": "20260610014027",
+    "captured_at_utc": "2026-07-28T18:09:46.104948+00:00",
+    "success": true,
+    "availability_note": "200",
+    "attempts": [
+      {
+        "attempt": 1,
+        "target": "https://www.ibtimes.co.uk/nyc-knicks-nba-finals-security-1801519",
+        "status_code": 302,
+        "content_location": "",
+        "location": "https://web.archive.org/web/20260728180859/https://www.ibtimes.co.uk/nyc-knicks-nba-finals-security-1801519",
+        "wayback_error": "",
+        "candidate": "https://web.archive.org/web/20260728180859/https://www.ibtimes.co.uk/nyc-knicks-nba-finals-security-1801519"
+      }
+    ]
+  },
+  {
+    "index": 19,
+    "name": "The Spun contemporaneous 90-minute wait report",
+    "live_url": "https://thespun.com/nba/photos-show-massive-lines-problem-outside-madison-square-garden-for-game-3",
+    "fallback_url_attempted": "",
+    "used_target": "https://thespun.com/nba/photos-show-massive-lines-problem-outside-madison-square-garden-for-game-3",
+    "archive_url": "https://web.archive.org/web/20260610020105/https://thespun.com/nba/photos-show-massive-lines-problem-outside-madison-square-garden-for-game-3",
+    "archive_timestamp": "20260610020105",
+    "before_archive_url": "https://web.archive.org/web/20260610020105/https://thespun.com/nba/photos-show-massive-lines-problem-outside-madison-square-garden-for-game-3",
+    "before_timestamp": "20260610020105",
+    "captured_at_utc": "2026-07-28T18:13:07.653700+00:00",
+    "success": true,
+    "availability_note": "200",
+    "attempts": [
+      {
+        "attempt": 1,
+        "target": "https://thespun.com/nba/photos-show-massive-lines-problem-outside-madison-square-garden-for-game-3",
+        "error": "ConnectTimeout: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /save/https://thespun.com/nba/photos-show-massive-lines-problem-outside-madison-square-garden-for-game-3 (Caused by ConnectTimeoutError(<HTTPSConnection(host='web.archive.org', port=443) at 0x7f28453ba480>, 'Connection to web.archive.org timed out. (connect timeout=180)'))"
+      },
+      {
+        "attempt": 2,
+        "target": "https://thespun.com/nba/photos-show-massive-lines-problem-outside-madison-square-garden-for-game-3",
+        "status_code": 520,
+        "content_location": "",
+        "location": "",
+        "wayback_error": "",
+        "candidate": ""
+      }
+    ]
+  }
+]
