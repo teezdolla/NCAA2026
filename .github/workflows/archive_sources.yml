@@ -6,6 +6,8 @@ on:
     paths:
       - archive_urls.py
       - .github/workflows/archive_sources.yml
+  issues:
+    types: [opened]
   workflow_dispatch:
 
 permissions:
@@ -41,5 +43,3 @@ jobs:
             git commit -m "Record Wayback preservation results"
             git push
           fi
-
-# Triggered after workflow creation so the push event is evaluated with the workflow already present.
